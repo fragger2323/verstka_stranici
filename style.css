@@ -1,0 +1,399 @@
+/* Сбросы */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #0B1D26;
+    color: #FFFFFF;
+    line-height: 1.6;
+    overflow-x: hidden;
+    position: relative;
+    min-height: 4600px;          /* общая высота макета */
+    box-shadow: 0px 0px 100px 0px rgba(0,0,0,0.2);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Контейнер для шапки и подвала */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Декоративные слои 1.png, 2.png, 3.png */
+.decor-layer {
+    position: absolute;
+    top: 0;
+    width: 1920px;
+    height: 4600px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    pointer-events: none;
+    z-index: 50;
+}
+.decor-layer-1 { left: 896px; }
+.decor-layer-2 { left: 0; }
+.decor-layer-3 { left: 896px; }
+
+/* Шапка */
+.header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 30;
+    padding: 30px 0;
+}
+
+.header__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Georgia', serif;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.nav__list {
+    display: flex;
+    gap: 40px;
+}
+
+.nav__link {
+    font-family: 'Georgia', serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: #FFFFFF;
+}
+
+.account-link {
+    font-family: 'Arial', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.account-link::before {
+    content: "👤";
+    font-size: 20px;
+}
+
+/* Боковые панели */
+.sidebar {
+    position: fixed;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 40;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    color: #FFFFFF;
+    font-size: 14px;
+    writing-mode: vertical-rl;
+}
+
+.sidebar--left {
+    left: 20px;          /* прижато к левому краю */
+}
+
+.sidebar--right {
+    right: 20px;         /* прижато к правому краю */
+}
+
+.sidebar__pagination {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar__pagination li {
+    margin: 15px 0;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.sidebar__pagination a.active {
+    color: #FBD784;
+    font-weight: 700;
+}
+
+.sidebar__social img {
+    width: 20px;
+    height: 20px;
+    filter: brightness(0) invert(1);
+}
+
+/* Hero секция */
+.hero {
+    position: relative;
+    width: 1920px;
+    height: 1200px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.parallax {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.parallax__layer {
+    position: absolute;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: top center;
+}
+
+.parallax__layer--bg {
+    width: 1920px;
+    height: 1200px;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+.parallax__layer--hg {
+    width: 1920px;
+    height: 1513px;
+    top: -400px;
+    left: 0;
+    z-index: 2;
+}
+.parallax__layer--mg {
+    width: 1920px;
+    height: 1422px;
+    top: 464px;
+    left: 0;
+    z-index: 3;
+}
+.parallax__layer--vg {
+    width: 1920px;
+    height: 926px;
+    top: 768px;
+    left: 0;
+    z-index: 4;
+}
+.parallax__layer--gradient {
+    width: 1920px;
+    height: 1200px;
+    top: 0;
+    left: 0;
+    background-image: url('images/BG Hero2.png');
+    background-size: cover;
+    z-index: 6;          /* выше облаков */
+}
+
+.hero__content {
+    position: absolute;
+    top: 287px;
+    left: 500px;
+    width: 950px;
+    z-index: 10;
+    text-align: left;
+}
+
+.hero__subtitle {
+    font-size: 18px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #FBD784;
+    margin-bottom: 20px;
+}
+
+.hero__title {
+    font-family: 'Georgia', serif;
+    font-size: 70px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 30px;
+}
+
+.hero__scroll {
+    display: inline-block;
+    font-size: 16px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #fff;
+}
+
+/* Переходный полупрозрачный градиент (без рамки) */
+.hero-to-content-gradient {
+    width: 1920px;
+    height: 700px;
+    margin: 0 auto;
+    background: linear-gradient(180deg, rgba(11,29,38,0) 0%, rgba(11,29,38,0.4) 100%);
+    /* Прозрачность можно менять, чтобы фон был виден сильнее или слабее */
+    position: relative;
+    z-index: 5;
+}
+
+/* Контентные секции */
+.content {
+    position: relative;
+    width: 1920px;
+    margin: 0 auto;
+    background: #0B1D26;
+    padding-bottom: 100px;
+    z-index: 20;
+}
+
+.content__container {
+    max-width: 1462px;
+    margin-left: 229px;
+    display: flex;
+    flex-direction: column;
+    gap: 200px;
+}
+
+.content__item {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+}
+
+.content__item--reverse {
+    flex-direction: row-reverse;
+}
+
+.content__text {
+    flex: 1;
+    position: relative;
+}
+
+.content__number {
+    font-family: 'Arial', sans-serif;
+    font-weight: 700;
+    font-size: 240px;
+    line-height: 240px;
+    color: #FFFFFF;
+    opacity: 0.1;
+    display: block;
+    margin-bottom: -60px;
+    white-space: nowrap;
+    position: relative;
+    top: 38px;
+}
+
+.content__subtitle {
+    color: #FBD784;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.content__title {
+    font-family: 'Georgia', serif;
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.content__desc {
+    color: #ddd;
+    margin-bottom: 20px;
+}
+
+.content__link {
+    color: #FBD784;
+    display: inline-block;
+    border-bottom: 1px solid #FBD784;
+    padding-bottom: 5px;
+}
+
+.content__image {
+    flex: 1;
+}
+
+.content__image img {
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+/* Подвал */
+.footer {
+    width: 1920px;
+    margin: 0 auto;
+    background-color: #0B1D26;
+    padding: 60px 0 30px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.footer__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 100px;
+}
+
+.footer__info {
+    flex: 2;
+}
+
+.footer__logo {
+    margin-bottom: 20px;
+    display: inline-block;
+}
+
+.footer__desc {
+    max-width: 300px;
+    margin-bottom: 80px;
+    color: #aaa;
+}
+
+.footer__copy {
+    font-size: 14px;
+    color: #666;
+}
+
+.footer__links {
+    flex: 1;
+    display: flex;
+    gap: 80px;
+}
+
+.footer__col-title {
+    color: #FBD784;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.footer__list li {
+    margin-bottom: 12px;
+}
+
+.footer__list a {
+    color: #fff;
+}
+
+.footer__list a:hover {
+    color: #FBD784;
+}

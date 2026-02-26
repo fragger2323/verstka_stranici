@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MNTN — Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Декоративные слои 1.png, 2.png, 3.png -->
+    <div class="decor-layer decor-layer-1" style="background-image: url('images/1.png');"></div>
+    <div class="decor-layer decor-layer-2" style="background-image: url('images/2.png');"></div>
+    <div class="decor-layer decor-layer-3" style="background-image: url('images/3.png');"></div>
+
+    <!-- Левая боковая панель (Follow us) -->
+    <aside class="sidebar sidebar--left">
+        <span class="sidebar__text">Follow us</span>
+        <a href="#" class="sidebar__social"><img src="images/instagram.svg" alt="Instagram"></a>
+        <a href="#" class="sidebar__social"><img src="images/twitter.svg" alt="Twitter"></a>
+    </aside>
+
+    <!-- Правая боковая панель (Start, 01, 02, 03) -->
+    <aside class="sidebar sidebar--right">
+        <ul class="sidebar__pagination">
+            <li><a href="#" class="active">Start</a></li>
+            <li><a href="#">01</a></li>
+            <li><a href="#">02</a></li>
+            <li><a href="#">03</a></li>
+        </ul>
+    </aside>
+
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container header__container">
+            <div class="logo">MNTN</div>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="#" class="nav__link">Equipment</a></li>
+                    <li><a href="#" class="nav__link">About us</a></li>
+                    <li><a href="#" class="nav__link">Blog</a></li>
+                </ul>
+            </nav>
+            <a href="#" class="account-link">Account</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero-секция с параллаксом -->
+        <section class="hero">
+            <div class="parallax">
+                <!-- Основной фон -->
+                <div class="parallax__layer parallax__layer--bg" style="background-image: url('images/BG Hero.png');"></div>
+                <!-- Облака -->
+                <div class="parallax__layer parallax__layer--hg" style="background-image: url('images/HG.png');"></div>
+                <!-- Горы -->
+                <div class="parallax__layer parallax__layer--mg" style="background-image: url('images/MG.png');"></div>
+                <!-- Земля с человеком -->
+                <div class="parallax__layer parallax__layer--vg" style="background-image: url('images/VG.png');"></div>
+                <!-- Градиент поверх облаков (BG Hero2.png) -->
+                <div class="parallax__layer parallax__layer--gradient" style="background-image: url('images/BG Hero2.png');"></div>
+            </div>
+
+            <!-- Контент внутри hero -->
+            <div class="hero__content">
+                <p class="hero__subtitle">A Hiking guide</p>
+                <h1 class="hero__title">Be prepared for the Mountains and beyond!</h1>
+                <a href="#" class="hero__scroll">scroll down</a>
+            </div>
+        </section>
+
+        <!-- Переходный полупрозрачный градиент (без рамки) -->
+        <div class="hero-to-content-gradient"></div>
+
+        <!-- Три контентные секции -->
+        <section class="content">
+            <div class="content__container">
+                <!-- Секция 01 -->
+                <div class="content__item">
+                    <div class="content__text">
+                        <span class="content__number">01</span>
+                        <p class="content__subtitle">GET STARTED</p>
+                        <h2 class="content__title">What level of hiker are you?</h2>
+                        <p class="content__desc">Determining what level of hiker you can be on important tool when planning future hikes. This hiking guide will help you plan hikes according to different hike ratings set by various websites like All Trekking and Modern Hikers. What type of hiker are you – novice, moderate, advanced, or expert?</p>
+                        <a href="#" class="content__link">read more →</a>
+                    </div>
+                    <div class="content__image">
+                        <img src="images/01.jpg" alt="Hiker">
+                    </div>
+                </div>
+
+                <!-- Секция 02 (реверс) -->
+                <div class="content__item content__item--reverse">
+                    <div class="content__text">
+                        <span class="content__number">02</span>
+                        <p class="content__subtitle">MAKING THE RIGHT Hiking Gear!</p>
+                        <h2 class="content__title">Picking the right Hiking Gear!</h2>
+                        <p class="content__desc">The nice thing about beginning hiking is that you don’t really need any special gear you can probably get away with things you already have. Let’s start with clothing. A typical mistake hiking beginners make is wearing jeans and regular clothes, which will get heavy and choke with the gear over weight.</p>
+                        <a href="#" class="content__link">read more →</a>
+                    </div>
+                    <div class="content__image">
+                        <img src="images/02.jpg" alt="Gear">
+                    </div>
+                </div>
+
+                <!-- Секция 03 -->
+                <div class="content__item">
+                    <div class="content__text">
+                        <span class="content__number">03</span>
+                        <p class="content__subtitle">WHERE YOU GO IS THE KEY</p>
+                        <h2 class="content__title">Understand Your Map & Timing</h2>
+                        <p class="content__desc">To start, print out this hiking guide and map. If it’s raining, throw them in your backpack. Mounted on a good day, study the map, and know a good place at the junction.</p>
+                        <a href="#" class="content__link">read more →</a>
+                    </div>
+                    <div class="content__image">
+                        <img src="images/03.jpg" alt="Map and compass">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="footer__info">
+                <div class="logo footer__logo">MNTN</div>
+                <p class="footer__desc">Get out there & discover your next slope, mountain & destination!</p>
+                <p class="footer__copy">Copyright 2026 MNTN, Inc. Terms & Privacy</p>
+            </div>
+            <div class="footer__links">
+                <div class="footer__col">
+                    <h4 class="footer__col-title">More on The Blog</h4>
+                    <ul class="footer__list">
+                        <li><a href="#">About MNTN</a></li>
+                        <li><a href="#">Contributors & Writers</a></li>
+                        <li><a href="#">Write For Us</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__col-title">More on MNTN</h4>
+                    <ul class="footer__list">
+                        <li><a href="#">The Team</a></li>
+                        <li><a href="#">Jobs</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
